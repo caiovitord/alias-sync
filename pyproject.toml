@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alias-sync"
+version = "0.1.0"
+description = "Sync aliases between bash and zsh on Linux/macOS"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+alias-sync = "alias_sync.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-v --tb=short"
