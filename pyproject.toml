@@ -7,7 +7,9 @@ name = "alias-sync"
 version = "0.1.0"
 description = "Sync aliases between bash and zsh on Linux/macOS"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "pip>=26.1.1",
+]
 
 [project.scripts]
 alias-sync = "alias_sync.__main__:main"
